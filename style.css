@@ -1,0 +1,59 @@
+.container{
+    background-color:aquamarine;
+    border:10px solid navy;
+    max-width: 1000px;
+    margin:0 auto
+}
+ 
+img{
+    width: 300px;
+    height: 320px;
+    border-radius: 50%;
+}
+
+.top_section{
+    display: flex;
+    justify-content:space-evenly;
+    margin-top: 50px;
+
+}
+
+.top_section h1{
+    font-size: 50px;
+    font-weight: 'bold';
+    margin-top: 105px;
+}
+
+
+.about_section{
+    margin-top: 50px;
+    text-align: center;
+}
+
+.about_section h1{
+    color: navy;
+    font-size: 40px;
+    font-weight: 1000;
+}
+
+.about_section p{
+    font-size: 20px;
+    line-height: 30px; 
+    letter-spacing: 0.5px;
+}
+
+.bio_section{     
+    margin-top: 50px;
+    margin-left: 40px;
+    margin-bottom: 50px;
+}
+
+ul{
+    line-height: 30px;
+    letter-spacing: 0.5px;
+}
+
+h2{
+    color: navy;
+}
+
